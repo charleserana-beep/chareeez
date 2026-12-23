@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas, My Love ❤️</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#240610;color:white;font-family:Georgia,serif;overflow-x:hidden}
+.page{display:none;min-height:100vh;padding:28px 18px;text-align:center;align-items:center;justify-content:center;flex-direction:column;position:relative;overflow:hidden}
+#page1{display:flex;background:radial-gradient(circle at top,#792033,transparent 55%),linear-gradient(160deg,#120811,#450b20,#170711)}
+#page2{background:radial-gradient(circle at top,#8d182b,transparent 55%),linear-gradient(150deg,#230510,#690d25,#1a0710)}
+h1{color:#fff0d8;font-size:clamp(30px,8vw,48px);text-shadow:0 0 15px #ff315c;margin-bottom:20px}
+.subtitle{color:#ffe0e8;line-height:1.8;font-style:italic;font-size:18px}
+.gift{font-size:145px;margin:30px 0;cursor:pointer;filter:drop-shadow(0 0 25px red);animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.1)}}
+.open-btn{background:linear-gradient(90deg,#a90020,#ff3158,#a90020);color:white;padding:17px 35px;border:3px solid #ffb3bd;border-radius:50px;font-size:19px;font-weight:bold;box-shadow:0 0 25px red;cursor:pointer;margin-top:25px}
+.open-btn:active{transform:scale(.94)}
+.footer{color:#ffcfdb;margin-top:30px;font-style:italic}
+.photo-frame{background:#fff0dc;padding:10px;width:min(310px,85vw);margin:20px auto;transform:rotate(-2deg);box-shadow:0 0 25px pink}
+.photo-frame img{width:100%;height:auto;max-height:430px;object-fit:cover;display:block}
+.love-title{font-size:clamp(30px,7vw,40px);color:#ffe6e6;text-shadow:0 0 15px red;margin:20px 0}
+.letter{width:min(550px,100%);background:linear-gradient(145deg,#ffe5c5,#f8d2a9);color:#4a1720;padding:28px 22px;border-radius:5px;box-shadow:0 0 30px #ff8b9e;text-align:left;line-height:1.8}
+.letter h2{text-align:center;margin-bottom:18px;color:#94142c;font-style:italic}
+.letter p{margin-bottom:15px}
+.signature{text-align:right;font-style:italic;font-weight:bold;color:#8d1028}
+.teddy{font-size:80px;margin-top:20px}
+.teddy-text{color:#ffccd8;font-style:italic}
+.snow,.heart{position:fixed;pointer-events:none;z-index:10}
+.snow{top:-20px;color:white;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh);opacity:0}}
+.heart{bottom:-30px;animation:float 6s linear forwards}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.decoration{color:#ffb8c7;font-size:25px;margin:10px}
+</style>
+</head>
+<body>
+<section class="page" id="page1">
+  <div class="decoration">❄️ ✨ 🎄 ✨ ❄️</div>
+  <h1>Merry Christmas,<br>My Love ❤️</h1>
+  <p class="subtitle">I have something special for you...<br>A little surprise made with love. ❤️</p>
+  <div class="gift" onclick="openGift()">🎁</div>
+  <p class="subtitle">Someone special deserves a surprise. ♡</p>
+  <button class="open-btn" onclick="openGift()">🎁 OPEN YOUR GIFT ❤️</button>
+  <div class="footer">Made with love, just for you.</div>
+</section>
+
+<section class="page" id="page2">
+  <div class="decoration">🎄 ❤️ ❄️ ❤️ 🎄</div>
+  <h1 class="love-title">Merry Christmas,<br>My Princess! ❤️</h1>
+  <p class="subtitle">You are my favorite Christmas gift. ♥</p>
+  <div class="photo-frame">
+    <img src="girlfriend.jpg" alt="My beautiful girlfriend">
+  </div>
+  <div class="letter">
+    <h2>💌 A Letter For You</h2>
+    <p>My Love,</p>
+    <p>Merry Christmas, my love! ❤️ I just want to remind you how special you are to me. Having you in my life is one of the most beautiful gifts I could ever ask for.</p>
+    <p>Thank you for your love, patience, understanding, and for all the little things you do that make my days happier. I promise to keep giving you my love, care, and appreciation.</p>
+    <p>This Christmas, I wish you endless happiness, good health, peace, and beautiful memories. I hope we continue making more memories together and celebrating many more Christmases side by side.</p>
+    <p>Always remember that you are loved, appreciated, and special to me. I love you so much! ❤️</p>
+    <p class="signature">Forever yours,<br>Your Love ❤️</p>
+  </div>
+  <div class="teddy">🧸</div>
+  <p class="teddy-text">Every Christmas is more beautiful because of you. ❤️</p>
+  <div class="footer">Made with endless love. 🎄</div>
+</section>
+
+<script>
+function openGift(){
+  document.getElementById("page1").style.display="none";
+  document.getElementById("page2").style.display="flex";
+  window.scrollTo(0,0);
+}
+setInterval(()=>{
+  const snow=document.createElement("div");
+  snow.className="snow";snow.textContent="❄";
+  snow.style.left=Math.random()*100+"vw";
+  snow.style.fontSize=(10+Math.random()*15)+"px";
+  snow.style.animationDuration=(4+Math.random()*5)+"s";
+  document.body.appendChild(snow);
+  setTimeout(()=>snow.remove(),9000);
+},250);
+setInterval(()=>{
+  const heart=document.createElement("div");
+  heart.className="heart";heart.textContent="❤️";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.fontSize="20px";
+  heart.style.animationDuration="6s";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),6500);
+},600);
+</script>
+</body>
+</html>
